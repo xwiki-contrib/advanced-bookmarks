@@ -8,11 +8,12 @@
     "test": "jest"
   },
   "devDependencies": {
+    "@jest/environment-jsdom-abstract": "30.5.2",
     "jest": "30.5.2",
-    "jest-environment-jsdom": "30.5.2"
+    "jsdom": "28.1.0"
   },
   "jest": {
-    "testEnvironment": "jsdom",
+    "testEnvironment": "<rootDir>/src/test/javascript/jsdomEnvironment.js",
     "testMatch": [
       "<rootDir>/src/test/javascript/**/*.test.js"
     ],
